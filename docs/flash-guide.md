@@ -242,8 +242,8 @@ Si hay urgentes (< 24h):
 
 | Función | Pin placa | GPIO |
 |---|---|---|
-| SDA (OLED) | D2 | GPIO4 |
-| SCL (OLED) | D1 | GPIO5 |
+| SDA (OLED) | D6 | GPIO12 |
+| SCL (OLED) | D5 | GPIO14 |
 | USB-Serial | — | CH340G integrado |
 
-> La pantalla OLED viene **soldada** en la placa IdeaSpark. No requiere cableado adicional.
+> La pantalla OLED viene **soldada** en la placa IdeaSpark. No requiere cableado adicional. El display es un **SSD1306 bicolor** (franja superior amarilla + resto azul), con la franja amarilla en los primeros ~16px de la parte superior del cristal.

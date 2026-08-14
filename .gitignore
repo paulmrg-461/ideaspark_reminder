@@ -1,0 +1,11 @@
+# Secrets / service accounts
+docs/*-firebase-adminsdk-*.json
+firmware/src/config.local.h
+
+# PlatformIO build artifacts
+firmware/.pio/
+
+# Node
+node_modules/
+functions/lib/
+functions/package-lock.json
